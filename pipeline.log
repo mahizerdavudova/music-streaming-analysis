@@ -1,0 +1,319 @@
+2026-01-31 15:38:17,300 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 15:38:17,300 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 15:38:17,569 - INFO - Успешно завершено: scripts/clean_csv.py
+2026-01-31 15:38:17,569 - INFO - Запуск скрипта: scripts/load_data.py
+2026-01-31 15:38:17,887 - INFO - Успешно завершено: scripts/load_data.py
+2026-01-31 15:38:17,887 - INFO - Запуск скрипта: scripts/plot_cities.py
+2026-01-31 15:38:25,203 - INFO - Успешно завершено: scripts/plot_cities.py
+2026-01-31 15:38:25,204 - INFO - Запуск скрипта: scripts/plot_trend.py
+2026-01-31 15:38:27,703 - INFO - Успешно завершено: scripts/plot_trend.py
+2026-01-31 15:38:27,703 - INFO - === ПАЙПЛАЙН ЗАВЕРШЕН ===
+2026-01-31 15:39:04,668 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 15:39:04,669 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 15:39:04,910 - INFO - Успешно завершено: scripts/clean_csv.py
+2026-01-31 15:39:04,910 - INFO - Запуск скрипта: scripts/load_data.py
+2026-01-31 15:39:05,156 - INFO - Успешно завершено: scripts/load_data.py
+2026-01-31 15:39:05,156 - INFO - Запуск скрипта: scripts/plot_cities.py
+2026-01-31 15:39:08,319 - INFO - Успешно завершено: scripts/plot_cities.py
+2026-01-31 15:39:08,319 - INFO - Запуск скрипта: scripts/plot_trend.py
+2026-01-31 15:39:16,001 - INFO - Успешно завершено: scripts/plot_trend.py
+2026-01-31 15:39:16,001 - INFO - === ПАЙПЛАЙН ЗАВЕРШЕН ===
+2026-01-31 15:41:06,850 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 15:41:06,851 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 15:41:07,092 - INFO - Успешно завершено: scripts/clean_csv.py
+2026-01-31 15:41:07,092 - INFO - Запуск скрипта: scripts/load_data.py
+2026-01-31 15:41:07,341 - INFO - Успешно завершено: scripts/load_data.py
+2026-01-31 15:41:07,342 - INFO - Запуск скрипта: scripts/plot_cities.py
+2026-01-31 15:41:10,098 - INFO - Успешно завершено: scripts/plot_cities.py
+2026-01-31 15:41:10,099 - INFO - Запуск скрипта: scripts/plot_trend.py
+2026-01-31 15:41:12,195 - INFO - Успешно завершено: scripts/plot_trend.py
+2026-01-31 15:41:12,195 - INFO - === ПАЙПЛАЙН ЗАВЕРШЕН ===
+2026-01-31 15:41:47,291 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 15:41:47,291 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 15:41:47,537 - ERROR - ОШИБКА в scripts/clean_csv.py: Traceback (most recent call last):
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/scripts/clean_csv.py", line 4, in <module>
+    df = pd.read_csv("data/subscriptions.csv")
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/common.py", line 926, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: 'data/subscriptions.csv'
+
+2026-01-31 15:41:47,537 - INFO - Запуск скрипта: scripts/load_data.py
+2026-01-31 15:41:47,772 - ERROR - ОШИБКА в scripts/load_data.py: 
+2026-01-31 15:41:47,772 - INFO - Запуск скрипта: scripts/plot_cities.py
+2026-01-31 15:41:48,209 - ERROR - ОШИБКА в scripts/plot_cities.py: Traceback (most recent call last):
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/scripts/plot_cities.py", line 5, in <module>
+    df = pd.read_csv("data/subscriptions.csv")
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/common.py", line 926, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: 'data/subscriptions.csv'
+
+2026-01-31 15:41:48,209 - INFO - Запуск скрипта: scripts/plot_trend.py
+2026-01-31 15:41:48,662 - ERROR - ОШИБКА в scripts/plot_trend.py: Traceback (most recent call last):
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/scripts/plot_trend.py", line 5, in <module>
+    df = pd.read_csv("data/subscriptions.csv")
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/common.py", line 926, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: 'data/subscriptions.csv'
+
+2026-01-31 15:41:48,663 - INFO - === ПАЙПЛАЙН ЗАВЕРШЕН ===
+2026-01-31 15:43:36,565 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 15:43:36,565 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 15:43:36,808 - ERROR - ОШИБКА в scripts/clean_csv.py: Traceback (most recent call last):
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/scripts/clean_csv.py", line 4, in <module>
+    df = pd.read_csv("data/subscriptions.csv")
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/common.py", line 926, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: 'data/subscriptions.csv'
+
+2026-01-31 15:43:36,808 - INFO - Запуск скрипта: scripts/load_data.py
+2026-01-31 15:43:37,045 - ERROR - ОШИБКА в scripts/load_data.py: 
+2026-01-31 15:43:37,046 - INFO - Запуск скрипта: scripts/plot_cities.py
+2026-01-31 15:43:37,489 - ERROR - ОШИБКА в scripts/plot_cities.py: Traceback (most recent call last):
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/scripts/plot_cities.py", line 5, in <module>
+    df = pd.read_csv("data/subscriptions.csv")
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/common.py", line 926, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: 'data/subscriptions.csv'
+
+2026-01-31 15:43:37,489 - INFO - Запуск скрипта: scripts/plot_trend.py
+2026-01-31 15:43:37,941 - ERROR - ОШИБКА в scripts/plot_trend.py: Traceback (most recent call last):
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/scripts/plot_trend.py", line 5, in <module>
+    df = pd.read_csv("data/subscriptions.csv")
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/common.py", line 926, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: 'data/subscriptions.csv'
+
+2026-01-31 15:43:37,942 - INFO - === ПАЙПЛАЙН ЗАВЕРШЕН ===
+2026-01-31 15:46:04,365 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 15:46:04,365 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 15:46:04,620 - ERROR - ОШИБКА в scripts/clean_csv.py: Traceback (most recent call last):
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/scripts/clean_csv.py", line 4, in <module>
+    df = pd.read_csv("data/subscriptions.csv")
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/mahizardavudova/Desktop/yandex_plus_project/.venv/lib/python3.13/site-packages/pandas/io/common.py", line 926, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: 'data/subscriptions.csv'
+
+2026-01-31 15:46:04,620 - CRITICAL - Пайплайн прерван на этапе очистки!
+2026-01-31 15:46:56,582 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 15:46:56,582 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 15:46:56,825 - INFO - Успешно завершено: scripts/clean_csv.py
+2026-01-31 15:46:56,825 - INFO - Запуск скрипта: scripts/load_data.py
+2026-01-31 15:46:57,073 - INFO - Успешно завершено: scripts/load_data.py
+2026-01-31 15:46:57,073 - INFO - Запуск скрипта: scripts/plot_cities.py
+2026-01-31 15:46:59,455 - INFO - Успешно завершено: scripts/plot_cities.py
+2026-01-31 15:46:59,455 - INFO - Запуск скрипта: scripts/plot_trend.py
+2026-01-31 15:47:00,849 - INFO - Успешно завершено: scripts/plot_trend.py
+2026-01-31 15:47:00,850 - INFO - === ПАЙПЛАЙН ЗАВЕРШЕН УСПЕШНО ===
+2026-01-31 17:40:17,255 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 17:40:17,255 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 17:40:17,282 - ERROR - ОШИБКА в scripts/clean_csv.py: Traceback (most recent call last):
+  File "/Users/mahizardavudova/Desktop/music-streaming-analysis/scripts/clean_csv.py", line 1, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+
+2026-01-31 17:40:17,282 - CRITICAL - Пайплайн прерван на этапе очистки!
+2026-01-31 17:41:18,564 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 17:41:18,565 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 17:41:25,676 - INFO - Успешно завершено: scripts/clean_csv.py
+2026-01-31 17:41:25,676 - INFO - Запуск скрипта: scripts/load_data.py
+2026-01-31 17:41:25,927 - INFO - Успешно завершено: scripts/load_data.py
+2026-01-31 17:41:25,927 - INFO - Запуск скрипта: scripts/plot_cities.py
+2026-01-31 17:41:26,170 - ERROR - ОШИБКА в scripts/plot_cities.py: Traceback (most recent call last):
+  File "/Users/mahizardavudova/Desktop/music-streaming-analysis/scripts/plot_cities.py", line 2, in <module>
+    import matplotlib.pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'
+
+2026-01-31 17:41:26,170 - INFO - Запуск скрипта: scripts/plot_trend.py
+2026-01-31 17:41:26,413 - ERROR - ОШИБКА в scripts/plot_trend.py: Traceback (most recent call last):
+  File "/Users/mahizardavudova/Desktop/music-streaming-analysis/scripts/plot_trend.py", line 2, in <module>
+    import matplotlib.pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'
+
+2026-01-31 17:41:26,413 - INFO - === ПАЙПЛАЙН ЗАВЕРШЕН УСПЕШНО ===
+2026-01-31 17:41:49,457 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 17:41:49,458 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 17:41:49,709 - INFO - Успешно завершено: scripts/clean_csv.py
+2026-01-31 17:41:49,709 - INFO - Запуск скрипта: scripts/load_data.py
+2026-01-31 17:41:49,968 - INFO - Успешно завершено: scripts/load_data.py
+2026-01-31 17:41:49,968 - INFO - Запуск скрипта: scripts/plot_cities.py
+2026-01-31 17:41:55,789 - INFO - Успешно завершено: scripts/plot_cities.py
+2026-01-31 17:41:55,789 - INFO - Запуск скрипта: scripts/plot_trend.py
+2026-01-31 17:41:58,535 - INFO - Успешно завершено: scripts/plot_trend.py
+2026-01-31 17:41:58,535 - INFO - === ПАЙПЛАЙН ЗАВЕРШЕН УСПЕШНО ===
+2026-01-31 17:44:25,570 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 17:44:25,570 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 17:44:25,808 - INFO - Успешно завершено: scripts/clean_csv.py
+2026-01-31 17:44:25,808 - INFO - Запуск скрипта: scripts/load_data.py
+2026-01-31 17:44:26,051 - INFO - Успешно завершено: scripts/load_data.py
+2026-01-31 17:44:26,051 - INFO - Запуск скрипта: scripts/plot_cities.py
+2026-01-31 17:44:28,609 - INFO - Успешно завершено: scripts/plot_cities.py
+2026-01-31 17:44:28,609 - INFO - Запуск скрипта: scripts/plot_trend.py
+2026-01-31 17:44:30,038 - INFO - Успешно завершено: scripts/plot_trend.py
+2026-01-31 17:44:30,038 - INFO - === ПАЙПЛАЙН ЗАВЕРШЕН УСПЕШНО ===
+2026-01-31 17:44:36,444 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 17:44:36,445 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 17:44:36,681 - INFO - Успешно завершено: scripts/clean_csv.py
+2026-01-31 17:44:36,681 - INFO - Запуск скрипта: scripts/load_data.py
+2026-01-31 17:44:36,924 - INFO - Успешно завершено: scripts/load_data.py
+2026-01-31 17:44:36,924 - INFO - Запуск скрипта: scripts/plot_cities.py
+2026-01-31 17:44:39,538 - INFO - Успешно завершено: scripts/plot_cities.py
+2026-01-31 17:44:39,539 - INFO - Запуск скрипта: scripts/plot_trend.py
+2026-01-31 17:44:41,388 - INFO - Успешно завершено: scripts/plot_trend.py
+2026-01-31 17:44:41,388 - INFO - === ПАЙПЛАЙН ЗАВЕРШЕН УСПЕШНО ===
+2026-01-31 17:49:22,843 - INFO - === СТАРТ ПАЙПЛАЙНА ===
+2026-01-31 17:49:22,843 - INFO - Запуск скрипта: scripts/clean_csv.py
+2026-01-31 17:49:23,440 - INFO - Успешно завершено: scripts/clean_csv.py
+2026-01-31 17:49:23,440 - INFO - Запуск скрипта: scripts/load_data.py
+2026-01-31 17:49:23,711 - INFO - Успешно завершено: scripts/load_data.py
+2026-01-31 17:49:23,712 - INFO - Запуск скрипта: scripts/plot_cities.py
+2026-01-31 17:49:28,346 - INFO - Успешно завершено: scripts/plot_cities.py
+2026-01-31 17:49:28,346 - INFO - Запуск скрипта: scripts/plot_trend.py
+2026-01-31 17:49:31,932 - INFO - Успешно завершено: scripts/plot_trend.py
+2026-01-31 17:49:31,932 - INFO - === ПАЙПЛАЙН ЗАВЕРШЕН УСПЕШНО ===
